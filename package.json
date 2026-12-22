@@ -1,0 +1,20 @@
+{
+  "name": "black-hole-motion",
+  "version": "1.0.0",
+  "description": "20-second film of a ray-traced black hole, rendered from code with Remotion and a GLSL shader",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "score": "node synth.mjs",
+    "render": "remotion render src/index.ts BlackHole out/video_silent.mp4 --muted",
+    "mix": "bash mix.sh"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547"
+  },
+  "private": true
+}
